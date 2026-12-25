@@ -1,5 +1,7 @@
 # UNsim-MFD: Hybrid differentiable traffic simulator with LTM and MFD-based bathtub model
 
+[![PyPi](https://img.shields.io/pypi/v/unsim-mfd.svg)](https://pypi.python.org/pypi/unsim-mfd)
+
 > [!IMPORTANT]
 > **An experimental project.** This is a spin-off project from UNsim. There may be bugs and inconsistencies, and the code and API may change.
 
@@ -26,7 +28,7 @@ See the example scripts in [`examples/`](examples/) (including the two-layer Sio
 ## Install
 
 ```bash
-pip install -e .
+pip install unsim-mfd
 ```
 
 If you want to use JAX acceleration and automatic differentiation, install a suitable JAX build for your environment (see the [JAX installation guide](https://docs.jax.dev/en/latest/installation.html)).
