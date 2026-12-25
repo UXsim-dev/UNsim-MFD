@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=63.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "unsim-mfd"
+description = "UNsim-MFD: Hybrid differentiable traffic simulator with Link Transmission Model and MFD-based bathtub model"
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.10"
+dependencies = ["unsim==0.18.1"]
+dynamic = ["version"]
+
+[tool.setuptools]
+packages = ["unsim_mfd", "unsim_mfd._unsim"]
+
+[tool.setuptools.dynamic]
+version = {attr = "unsim_mfd.__version__"}
